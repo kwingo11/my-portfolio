@@ -373,5 +373,14 @@ a:hover { color: #000; text-decoration-color: var(--text-dark); }
   background: #fff;
 }
 
+#post-list {
+  list-style: none;
+  padding: 0;
+}
+
+#post-list li {
+  margin-bottom: 10px;
+}
+
 /* ---------- SCROLLBAR / MISC ---------- */
 ::selection { background: #d8d8d8; }
