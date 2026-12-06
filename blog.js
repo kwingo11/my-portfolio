@@ -34,6 +34,5 @@ function loadPost() {
       }
       document.getElementById("post-title").textContent = post.title;
       document.getElementById("post-date").textContent = post.date;
-      document.getElementById("post-content").textContent = post.content;
-    });
+document.getElementById("post-content").innerHTML = post.content;    });
 }
