@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "hello-world",
+    "title": "Hello World",
+    "date": "2026-01-10",
+    "content": "This is my first post. Just testing how this blog works."
+  },
+  {
+    "slug": "thinking-about-ai",
+    "title": "Thinking About AI",
+    "date": "2026-02-02",
+    "content": "Some quick thoughts on AI today. Nothing fancy, just notes."
+  }
+]
