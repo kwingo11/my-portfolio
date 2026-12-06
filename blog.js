@@ -8,11 +8,17 @@ function loadPostList() {
     .then(res => res.json())
     .then(posts => {
       const list = document.getElementById("post-list");
-      posts.forEach(post => {
-        const li = document.createElement("li");
-        li.innerHTML = `<a href="post.html?slug=${post.slug}">${post.title}</a> — ${post.date}`;
-        list.appendChild(li);
-      });
+      posts
+        .sort((a, b) => new Date(b.date) - new Date(a.date))
+        .forEach(post => {
+          const card = document.createElement("div");
+          card.className = "card";
+          card.innerHTML = `
+            <a href="post.html?slug=${post.slug}"><h3>${post.title}</h3></a>
+            <p>${post.date}</p>
+          `;
+          list.appendChild(card);
+        });
     });
 }
 
