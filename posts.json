@@ -1,9 +1,13 @@
 [
   {
-    "slug": "hello-world",
-    "title": "Hello World",
+    "slug": "ai-evaluation",
+    "title": "How to evaluate if you should outsource your thinking to AI",
     "date": "2026-01-10",
-    "content": "This is my first post. Just testing how this blog works."
+    "content": "AI is good at stuff. That doesn't mean we should use it for everything. Especially thinking.
+    It's definitely faster than humans at coding, making recipes, and planning workouts. And in some ways, it might even be better, depending on the human.
+    I've had some good experiences with AI. AI coded this website. It helps me with a lot of things I don't know how to do. But I'm not going to outsource all of my thinking to it.
+    Before dashing off to let AI think through your next task for you, do a comparative analysis. Here's how that would work.
+    First, you try to do the task yourself"
   },
   {
     "slug": "thinking-about-ai",
